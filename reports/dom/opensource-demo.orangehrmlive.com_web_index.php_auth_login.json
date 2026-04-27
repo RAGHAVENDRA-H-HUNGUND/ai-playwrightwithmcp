@@ -1,0 +1,74 @@
+[
+  {
+    "tag": "INPUT",
+    "id": null,
+    "name": "_token",
+    "type": "hidden",
+    "placeholder": null,
+    "text": null
+  },
+  {
+    "tag": "INPUT",
+    "id": null,
+    "name": "username",
+    "type": "text",
+    "placeholder": "Username",
+    "text": null
+  },
+  {
+    "tag": "INPUT",
+    "id": null,
+    "name": "password",
+    "type": "password",
+    "placeholder": "Password",
+    "text": null
+  },
+  {
+    "tag": "BUTTON",
+    "id": null,
+    "name": null,
+    "type": "submit",
+    "placeholder": null,
+    "text": "Login"
+  },
+  {
+    "tag": "A",
+    "id": null,
+    "name": null,
+    "type": null,
+    "placeholder": null,
+    "text": null
+  },
+  {
+    "tag": "A",
+    "id": null,
+    "name": null,
+    "type": null,
+    "placeholder": null,
+    "text": null
+  },
+  {
+    "tag": "A",
+    "id": null,
+    "name": null,
+    "type": null,
+    "placeholder": null,
+    "text": null
+  },
+  {
+    "tag": "A",
+    "id": null,
+    "name": null,
+    "type": null,
+    "placeholder": null,
+    "text": null
+  },
+  {
+    "tag": "A",
+    "id": null,
+    "name": null,
+    "type": null,
+    "placeholder": null,
+    "text": "OrangeHRM, Inc"
+  }
+]

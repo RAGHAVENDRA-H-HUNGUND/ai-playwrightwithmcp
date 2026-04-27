@@ -1,0 +1,41 @@
+[
+  {
+    "test_name": "Validate username",
+    "steps": [
+      "Enter valid data",
+      "Submit"
+    ],
+    "expected_result": "Input accepted"
+  },
+  {
+    "test_name": "Negative test for username",
+    "steps": [
+      "Enter invalid data",
+      "Submit"
+    ],
+    "expected_result": "Validation error shown"
+  },
+  {
+    "test_name": "Validate password",
+    "steps": [
+      "Enter valid data",
+      "Submit"
+    ],
+    "expected_result": "Input accepted"
+  },
+  {
+    "test_name": "Negative test for password",
+    "steps": [
+      "Enter invalid data",
+      "Submit"
+    ],
+    "expected_result": "Validation error shown"
+  },
+  {
+    "test_name": "Verify Login click",
+    "steps": [
+      "Click button"
+    ],
+    "expected_result": "Action triggered"
+  }
+]
