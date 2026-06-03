@@ -1,5 +1,5 @@
 import { ruleBasedTests } from "./ruleEngine";
-import { aiTests } from "../engine/aiengine";
+import { aiTests } from "../engine/aiEngine";
 import { mergeTests } from "./testMerger";
 
 export async function generateHybridTests(dom: any[]) {

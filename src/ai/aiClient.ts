@@ -1,11 +1,12 @@
 import axios from 'axios';
 import { config } from '../../config/config';
+import { CONFIG } from '../../config/constants';
 
 export async function callAI(prompt: string): Promise<string> {
   const response = await axios.post(
-    'https://api.openai.com/v1/chat/completions',
+    CONFIG.API.OPENAI_ENDPOINT,
     {
-      model: config.model,
+      model: CONFIG.API.AI_MODEL,
       messages: [{ role: 'user', content: prompt }],
     },
     {

@@ -1,0 +1,149 @@
+[
+  {
+    "testId": "LOGIN_001",
+    "testName": "Valid login with correct credentials",
+    "username": "Admin",
+    "password": "admin123",
+    "expectedResult": "Login successful",
+    "expectedUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+    "testType": "positive",
+    "shouldNavigate": true
+  },
+  {
+    "testId": "LOGIN_002",
+    "testName": "Login with invalid username",
+    "username": "InvalidUser",
+    "password": "admin123",
+    "expectedResult": "Invalid credentials error",
+    "expectedErrorMessage": "Invalid credentials",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_003",
+    "testName": "Login with invalid password",
+    "username": "Admin",
+    "password": "wrongpassword",
+    "expectedResult": "Invalid credentials error",
+    "expectedErrorMessage": "Invalid credentials",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_004",
+    "testName": "Login with empty username",
+    "username": "",
+    "password": "admin123",
+    "expectedResult": "Username is required - no navigation expected",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "required_field"
+  },
+  {
+    "testId": "LOGIN_005",
+    "testName": "Login with empty password",
+    "username": "Admin",
+    "password": "",
+    "expectedResult": "Password is required - no navigation expected",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "required_field"
+  },
+  {
+    "testId": "LOGIN_006",
+    "testName": "Login with both fields empty",
+    "username": "",
+    "password": "",
+    "expectedResult": "Both fields required - no navigation expected",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "required_fields"
+  },
+  {
+    "testId": "LOGIN_007",
+    "testName": "Login with special characters in username",
+    "username": "@#$%^&*()",
+    "password": "admin123",
+    "expectedResult": "Invalid credentials error",
+    "expectedErrorMessage": "Invalid credentials",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_008",
+    "testName": "Login with spaces in username",
+    "username": " Admin ",
+    "password": "admin123",
+    "expectedResult": "Invalid credentials error",
+    "expectedErrorMessage": "Invalid credentials",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_009",
+    "testName": "Login with SQL injection attempt",
+    "username": "Admin' OR '1'='1",
+    "password": "admin123",
+    "expectedResult": "Invalid credentials error",
+    "expectedErrorMessage": "Invalid credentials",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_010",
+    "testName": "Login with very long username",
+    "username": "Adminsadasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasd",
+    "password": "admin123",
+    "expectedResult": "Invalid credentials error or validation error",
+    "expectedErrorMessage": "Invalid",
+    "testType": "negative",
+    "shouldNavigate": false
+  },
+  {
+    "testId": "LOGIN_011",
+    "testName": "Verify username field is required",
+    "username": "",
+    "password": "TestPassword",
+    "expectedResult": "Username field validation - should not submit",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "required_field_validation"
+  },
+  {
+    "testId": "LOGIN_012",
+    "testName": "Verify password field is required",
+    "username": "TestUser",
+    "password": "",
+    "expectedResult": "Password field validation - should not submit",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "required_field_validation"
+  },
+  {
+    "testId": "LOGIN_013",
+    "testName": "Verify username field cannot contain only whitespace",
+    "username": "   ",
+    "password": "admin123",
+    "expectedResult": "Whitespace-only username rejected",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "whitespace_validation"
+  },
+  {
+    "testId": "LOGIN_014",
+    "testName": "Verify password field cannot contain only whitespace",
+    "username": "Admin",
+    "password": "   ",
+    "expectedResult": "Whitespace-only password rejected",
+    "expectedErrorMessage": "required",
+    "testType": "negative",
+    "shouldNavigate": false,
+    "validationType": "whitespace_validation"
+  }
+]

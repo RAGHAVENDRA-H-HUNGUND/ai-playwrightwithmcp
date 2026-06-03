@@ -1,0 +1,1021 @@
+{
+  "config": {
+    "configFile": "E:\\aiplaywrightframework\\playwright.config.ts",
+    "rootDir": "E:/aiplaywrightframework/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/aiplaywrightframework/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "E:/aiplaywrightframework/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "reports/junit/results.xml"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.60.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Page Tests with Test Data",
+          "file": "login.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "LOGIN_001 - Valid login with correct credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10874,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_001: Valid login with correct credentials - PASSED\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:39:24.822Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-e669dc1a628fdcc8c2b2",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_002 - Login with invalid username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6597,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_002: Login with invalid username - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:39:37.661Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-1ab4493f974fb49c41ce",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_003 - Login with invalid password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6885,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_003: Login with invalid password - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:39:44.293Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-90d572df05845dde6ef9",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_004 - Login with empty username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6020,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_004: Login with empty username - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:39:51.216Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-d5d0f9b1fd549cf477f8",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_005 - Login with empty password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5895,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_005: Login with empty password - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:39:57.272Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-0f7e8b0f29c9d9a3725f",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_006 - Login with both fields empty",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5902,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_006: Login with both fields empty - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:03.199Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-6f2348ba554070a47e29",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_007 - Login with special characters in username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6711,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_007: Login with special characters in username - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:09.127Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-c4ce9d36415a34e908f0",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_008 - Login with spaces in username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5731,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_008: Login with spaces in username - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:15.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-84ff3e11c106a82bfb3e",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_009 - Login with SQL injection attempt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6439,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_009: Login with SQL injection attempt - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:21.621Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-ff77a5d465867595c630",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_010 - Login with very long username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6091,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_010: Login with very long username - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:28.086Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-1009ff5a9f313f7fa1c8",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_011 - Verify username field is required",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5865,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_011: Verify username field is required - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:34.204Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-3531a858e690bfe02eb5",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_012 - Verify password field is required",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5747,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_012: Verify password field is required - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:40.092Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-64d74c55a3c7bc26944a",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_013 - Verify username field cannot contain only whitespace",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6058,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_013: Verify username field cannot contain only whitespace - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:45.860Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-15188ee030af14850fb2",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "LOGIN_014 - Verify password field cannot contain only whitespace",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6054,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ LOGIN_014: Verify password field cannot contain only whitespace - PASSED (Remained on login page)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:51.946Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-ccf1f78bcadb1666cb81",
+              "file": "login.spec.ts",
+              "line": 12,
+              "column": 9
+            },
+            {
+              "title": "Verify username field exists and is interactive",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3617,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Username field is interactive and accepts input\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:40:58.024Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-70af16a02642713d2650",
+              "file": "login.spec.ts",
+              "line": 69,
+              "column": 7
+            },
+            {
+              "title": "Verify password field exists and is interactive",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3767,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Password field is interactive and accepts input\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:01.665Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-5db5b7f74a0fa6d882d3",
+              "file": "login.spec.ts",
+              "line": 84,
+              "column": 7
+            },
+            {
+              "title": "Verify form can be submitted with credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6778,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Login button is enabled\n"
+                        },
+                        {
+                          "text": "✓ Form submission attempted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:05.457Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-6652c6b0aaa391227f6f",
+              "file": "login.spec.ts",
+              "line": 99,
+              "column": 7
+            },
+            {
+              "title": "Verify username field is required - empty submission",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5789,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Username field validation working - form not submitted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:12.257Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-6ca54875b73765bd2c5d",
+              "file": "login.spec.ts",
+              "line": 124,
+              "column": 7
+            },
+            {
+              "title": "Verify password field is required - empty submission",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5834,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Password field validation working - form not submitted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:18.073Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-480cfec96529b639fbd3",
+              "file": "login.spec.ts",
+              "line": 148,
+              "column": 7
+            },
+            {
+              "title": "Verify both fields are required - empty submission",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5750,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Both fields required validation working - form not submitted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:23.927Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-e6e206e0ddba358e6036",
+              "file": "login.spec.ts",
+              "line": 172,
+              "column": 7
+            },
+            {
+              "title": "Verify username field rejects whitespace-only input",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5956,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Whitespace-only username rejected - form not submitted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:29.703Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-8d9a0f85af7ce3b7d81a",
+              "file": "login.spec.ts",
+              "line": 194,
+              "column": 7
+            },
+            {
+              "title": "Verify password field rejects whitespace-only input",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5819,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Whitespace-only password rejected - form not submitted\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:35.682Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-a6865c80bd1ba746ba55",
+              "file": "login.spec.ts",
+              "line": 219,
+              "column": 7
+            },
+            {
+              "title": "Verify required field validation on username field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5931,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Username field - required attribute: null, aria-required: null\n"
+                        },
+                        {
+                          "text": "✓ Username required field validation working\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:41.520Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-196375419b3a0ae7e269",
+              "file": "login.spec.ts",
+              "line": 244,
+              "column": 7
+            },
+            {
+              "title": "Verify required field validation on password field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5797,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Password field - required attribute: null, aria-required: null\n"
+                        },
+                        {
+                          "text": "✓ Password required field validation working\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T15:41:47.469Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d226df76fe2d4ea0e198-bc143eb50828d4cd142a",
+              "file": "login.spec.ts",
+              "line": 270,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-01T15:39:23.305Z",
+    "duration": 150106.293,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

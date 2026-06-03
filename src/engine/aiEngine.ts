@@ -1,5 +1,6 @@
 import axios from "axios";
 import { config } from "../../config/config";
+import { CONFIG } from "../../config/constants";
 
 export async function aiTests(dom: any) {
   if (!config.openaiApiKey) return [];
@@ -21,9 +22,9 @@ ${JSON.stringify(dom)}
 `;
 
   const res = await axios.post(
-    "https://api.openai.com/v1/chat/completions",
+    CONFIG.API.OPENAI_ENDPOINT,
     {
-      model: "gpt-4o-mini",
+      model: CONFIG.API.AI_MODEL,
       messages: [{ role: "user", content: prompt }],
       temperature: 0.2
     },

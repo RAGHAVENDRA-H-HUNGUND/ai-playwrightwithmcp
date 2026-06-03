@@ -1,0 +1,151 @@
+<testsuites id="" name="" tests="24" failures="0" skipped="0" errors="0" time="150.106293">
+<testsuite name="login.spec.ts" timestamp="2026-06-01T15:39:24.028Z" hostname="chromium" tests="24" failures="0" skipped="0" time="145.907" errors="0">
+<testcase name="Login Page Tests with Test Data › LOGIN_001 - Valid login with correct credentials" classname="login.spec.ts" time="10.874">
+<system-out>
+<![CDATA[✓ LOGIN_001: Valid login with correct credentials - PASSED
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_002 - Login with invalid username" classname="login.spec.ts" time="6.597">
+<system-out>
+<![CDATA[✓ LOGIN_002: Login with invalid username - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_003 - Login with invalid password" classname="login.spec.ts" time="6.885">
+<system-out>
+<![CDATA[✓ LOGIN_003: Login with invalid password - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_004 - Login with empty username" classname="login.spec.ts" time="6.02">
+<system-out>
+<![CDATA[✓ LOGIN_004: Login with empty username - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_005 - Login with empty password" classname="login.spec.ts" time="5.895">
+<system-out>
+<![CDATA[✓ LOGIN_005: Login with empty password - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_006 - Login with both fields empty" classname="login.spec.ts" time="5.902">
+<system-out>
+<![CDATA[✓ LOGIN_006: Login with both fields empty - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_007 - Login with special characters in username" classname="login.spec.ts" time="6.711">
+<system-out>
+<![CDATA[✓ LOGIN_007: Login with special characters in username - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_008 - Login with spaces in username" classname="login.spec.ts" time="5.731">
+<system-out>
+<![CDATA[✓ LOGIN_008: Login with spaces in username - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_009 - Login with SQL injection attempt" classname="login.spec.ts" time="6.439">
+<system-out>
+<![CDATA[✓ LOGIN_009: Login with SQL injection attempt - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_010 - Login with very long username" classname="login.spec.ts" time="6.091">
+<system-out>
+<![CDATA[✓ LOGIN_010: Login with very long username - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_011 - Verify username field is required" classname="login.spec.ts" time="5.865">
+<system-out>
+<![CDATA[✓ LOGIN_011: Verify username field is required - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_012 - Verify password field is required" classname="login.spec.ts" time="5.747">
+<system-out>
+<![CDATA[✓ LOGIN_012: Verify password field is required - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_013 - Verify username field cannot contain only whitespace" classname="login.spec.ts" time="6.058">
+<system-out>
+<![CDATA[✓ LOGIN_013: Verify username field cannot contain only whitespace - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › LOGIN_014 - Verify password field cannot contain only whitespace" classname="login.spec.ts" time="6.054">
+<system-out>
+<![CDATA[✓ LOGIN_014: Verify password field cannot contain only whitespace - PASSED (Remained on login page)
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify username field exists and is interactive" classname="login.spec.ts" time="3.617">
+<system-out>
+<![CDATA[✓ Username field is interactive and accepts input
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify password field exists and is interactive" classname="login.spec.ts" time="3.767">
+<system-out>
+<![CDATA[✓ Password field is interactive and accepts input
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify form can be submitted with credentials" classname="login.spec.ts" time="6.778">
+<system-out>
+<![CDATA[✓ Login button is enabled
+✓ Form submission attempted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify username field is required - empty submission" classname="login.spec.ts" time="5.789">
+<system-out>
+<![CDATA[✓ Username field validation working - form not submitted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify password field is required - empty submission" classname="login.spec.ts" time="5.834">
+<system-out>
+<![CDATA[✓ Password field validation working - form not submitted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify both fields are required - empty submission" classname="login.spec.ts" time="5.75">
+<system-out>
+<![CDATA[✓ Both fields required validation working - form not submitted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify username field rejects whitespace-only input" classname="login.spec.ts" time="5.956">
+<system-out>
+<![CDATA[✓ Whitespace-only username rejected - form not submitted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify password field rejects whitespace-only input" classname="login.spec.ts" time="5.819">
+<system-out>
+<![CDATA[✓ Whitespace-only password rejected - form not submitted
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify required field validation on username field" classname="login.spec.ts" time="5.931">
+<system-out>
+<![CDATA[✓ Username field - required attribute: null, aria-required: null
+✓ Username required field validation working
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Page Tests with Test Data › Verify required field validation on password field" classname="login.spec.ts" time="5.797">
+<system-out>
+<![CDATA[✓ Password field - required attribute: null, aria-required: null
+✓ Password required field validation working
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
